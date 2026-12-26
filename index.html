@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Car Detailing Barcelona · Poblenou</title>
+  <meta name="description" content="Car Detailing Barcelona en Poblenou, Sant Martí. Lavado de detalle a mano, interior, pulido y protección. 4,6 ★ · 203 reseñas en Google. Carrer de Pallars, 268." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>Car Detailing</strong>
+          <em>Barcelona</em>
+        </span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Principal">
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#antes-despues" data-i18n="nav.compare">Antes / Después</a>
+        <a href="#configura" data-i18n="nav.config">Configura</a>
+        <a href="#galeria" data-i18n="nav.gallery">Galería</a>
+        <a href="#visita" data-i18n="nav.visit">Visítanos</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="status-pill" id="statusPill" role="status">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="statusText">—</span>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="ca" aria-pressed="false">CA</button>
+        </div>
+        <a class="btn btn-gold nav-cta" href="https://wa.me/34632417669" target="_blank" rel="noopener" data-i18n="nav.book">Reservar</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menú">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-media" aria-hidden="true">
+        <img src="./images/hero.jpg" alt="" class="hero-img" />
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-content">
+        <div class="status-pill hero-status" id="heroStatusPill" role="status">
+          <span class="status-dot" id="heroStatusDot"></span>
+          <span id="heroStatusText">—</span>
+        </div>
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Estudio de detailing · Poblenou</p>
+        <h1 class="reveal delay-1">
+          <span data-i18n="hero.title1">Acabado espejo.</span>
+          <span class="gold" data-i18n="hero.title2">Cuidado a mano.</span>
+        </h1>
+        <p class="hero-lead reveal delay-2" data-i18n="hero.lead">Lavado de detalle, interior, pulido y protección en Carrer de Pallars, 268. Reserva por WhatsApp o llama al 632 41 76 69.</p>
+        <div class="hero-cta reveal delay-3">
+          <a class="btn btn-gold" href="#configura" data-i18n="hero.ctaConfig">Configura tu detailing</a>
+          <a class="btn btn-ghost" href="tel:+34632417669" data-i18n="hero.ctaCall">Llamar 632 41 76 69</a>
+        </div>
+        <p class="hero-note reveal delay-4" data-i18n="hero.note">Fotos de archivo · referencias visuales, no trabajos del taller.</p>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Datos verificados">
+      <div class="metrics-strip">
+        <article class="metric reveal">
+          <strong>4,6 ★</strong>
+          <span data-i18n="metrics.rating">Google</span>
+        </article>
+        <article class="metric reveal delay-1">
+          <strong>203</strong>
+          <span data-i18n="metrics.reviews">reseñas en Google</span>
+        </article>
+        <article class="metric reveal delay-2">
+          <strong data-i18n="metrics.daysValue">6 días</strong>
+          <span data-i18n="metrics.days">L–S</span>
+        </article>
+        <article class="metric reveal delay-3">
+          <strong>Poblenou</strong>
+          <span>Sant Martí · 08005</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="services.eyebrow">Servicios</p>
+        <h2 data-i18n="services.title">Tratamientos de detailing</h2>
+        <p data-i18n="services.lead">Carta real del estudio. El presupuesto se confirma por teléfono o WhatsApp según el vehículo.</p>
+      </div>
+      <div class="service-grid">
+        <article class="glass-card service-card reveal">
+          <span class="service-index">01</span>
+          <h3 data-i18n="services.s1t">Lavado de detalle a mano</h3>
+          <p data-i18n="services.s1d">Limpieza exterior cuidada, sin túnel automático.</p>
+        </article>
+        <article class="glass-card service-card reveal delay-1">
+          <span class="service-index">02</span>
+          <h3 data-i18n="services.s2t">Detailing exterior e interior</h3>
+          <p data-i18n="services.s2d">Trabajo completo de carrocería y habitáculo.</p>
+        </article>
+        <article class="glass-card service-card reveal delay-2">
+          <span class="service-index">03</span>
+          <h3 data-i18n="services.s3t">Limpieza profunda de tapicería y cuero</h3>
+          <p data-i18n="services.s3d">Asientos, paneles y superficies interiores.</p>
+        </article>
+        <article class="glass-card service-card reveal">
+          <span class="service-index">04</span>
+          <h3 data-i18n="services.s4t">Pulido de carrocería y faros</h3>
+          <p data-i18n="services.s4d">Recuperación de brillo en pintura y ópticas.</p>
+        </article>
+        <article class="glass-card service-card reveal delay-1">
+          <span class="service-index">05</span>
+          <h3 data-i18n="services.s5t">Protección y acabado espejo</h3>
+          <p data-i18n="services.s5d">Capa de protección y lectura visual de alto brillo.</p>
+        </article>
+        <article class="glass-card service-card service-card-cta reveal delay-2">
+          <h3 data-i18n="services.ctaT">¿Hablamos de tu coche?</h3>
+          <p data-i18n="services.ctaD">Indica modelo y tratamiento. Te confirmamos disponibilidad.</p>
+          <a class="btn btn-gold" href="https://wa.me/34632417669" target="_blank" rel="noopener">WhatsApp</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="antes-despues">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="compare.eyebrow">Comparativa visual</p>
+        <h2 data-i18n="compare.title">Antes / después</h2>
+        <p data-i18n="compare.lead">Desliza para comparar un acabado apagado con un acabado espejo. Fotos de archivo como referencia visual.</p>
+      </div>
+      <div class="compare reveal" id="compare">
+        <div class="compare-frame">
+          <img class="compare-after" src="./images/after.jpg" alt="" data-i18n-alt="compare.afterAlt" />
+          <div class="compare-before-wrap" id="compareBeforeWrap">
+            <img class="compare-before" src="./images/after.jpg" alt="" data-i18n-alt="compare.beforeAlt" />
+          </div>
+          <div class="compare-handle" id="compareHandle" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Comparador">
+            <span class="compare-line"></span>
+            <span class="compare-knob"></span>
+          </div>
+          <span class="compare-tag tag-before" data-i18n="compare.before">Antes</span>
+          <span class="compare-tag tag-after" data-i18n="compare.after">Después</span>
+        </div>
+        <p class="caption" data-i18n="compare.caption">Referencia de archivo: el lado izquierdo simula un acabado estándar; el derecho, un brillo espejo. No es un trabajo fotografiado en Pallars 268.</p>
+      </div>
+    </section>
+
+    <section class="section" id="configura">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="config.eyebrow">Reserva guiada</p>
+        <h2 data-i18n="config.title">Configura tu detailing</h2>
+        <p data-i18n="config.lead">Elige vehículo, tratamiento, extras y día. El resumen se envía por WhatsApp. Sin precios fijos en la web.</p>
+      </div>
+      <div class="config-layout">
+        <form class="config-form" id="configForm">
+          <fieldset class="reveal">
+            <legend data-i18n="config.vehicle">Tipo de vehículo</legend>
+            <div class="choice-grid" data-group="vehicle">
+              <button type="button" class="choice is-selected" data-value="compacto" data-i18n="config.v1">Compacto</button>
+              <button type="button" class="choice" data-value="berlina" data-i18n="config.v2">Berlina</button>
+              <button type="button" class="choice" data-value="suv" data-i18n="config.v3">SUV / 4x4</button>
+              <button type="button" class="choice" data-value="deportivo" data-i18n="config.v4">Deportivo / Furgoneta</button>
+            </div>
+          </fieldset>
+          <fieldset class="reveal">
+            <legend data-i18n="config.treatment">Tratamiento</legend>
+            <div class="choice-grid" data-group="treatment">
+              <button type="button" class="choice is-selected" data-value="lavado" data-i18n="config.t1">Lavado de detalle</button>
+              <button type="button" class="choice" data-value="interior" data-i18n="config.t2">Interior y tapicería</button>
+              <button type="button" class="choice" data-value="pulido" data-i18n="config.t3">Pulido de faros y carrocería</button>
+              <button type="button" class="choice" data-value="completo" data-i18n="config.t4">Detailing completo</button>
+            </div>
+          </fieldset>
+          <fieldset class="reveal">
+            <legend data-i18n="config.extras">Extras</legend>
+            <div class="toggle-row" data-group="extras">
+              <button type="button" class="toggle" data-value="llantas" data-i18n="config.e1">Llantas</button>
+              <button type="button" class="toggle" data-value="cuero" data-i18n="config.e2">Cuero</button>
+              <button type="button" class="toggle" data-value="olores" data-i18n="config.e3">Olores</button>
+              <button type="button" class="toggle" data-value="hidro" data-i18n="config.e4">Efecto hidrofóbico</button>
+            </div>
+          </fieldset>
+          <fieldset class="reveal">
+            <legend data-i18n="config.day">Día preferido</legend>
+            <div class="choice-grid days" data-group="day">
+              <button type="button" class="choice is-selected" data-value="lunes" data-i18n="day.mon">Lunes</button>
+              <button type="button" class="choice" data-value="martes" data-i18n="day.tue">Martes</button>
+              <button type="button" class="choice" data-value="miercoles" data-i18n="day.wed">Miércoles</button>
+              <button type="button" class="choice" data-value="jueves" data-i18n="day.thu">Jueves</button>
+              <button type="button" class="choice" data-value="viernes" data-i18n="day.fri">Viernes</button>
+              <button type="button" class="choice" data-value="sabado" data-i18n="day.sat">Sábado</button>
+            </div>
+            <p class="hint" data-i18n="config.sunday">Domingo cerrado.</p>
+          </fieldset>
+        </form>
+        <aside class="summary-card glass-card reveal" id="summaryCard">
+          <p class="eyebrow" data-i18n="config.summary">Tu selección</p>
+          <dl class="summary-list">
+            <div><dt data-i18n="config.vehicle">Tipo de vehículo</dt><dd id="sumVehicle">Compacto</dd></div>
+            <div><dt data-i18n="config.treatment">Tratamiento</dt><dd id="sumTreatment">Lavado de detalle</dd></div>
+            <div><dt data-i18n="config.extras">Extras</dt><dd id="sumExtras">—</dd></div>
+            <div><dt data-i18n="config.day">Día preferido</dt><dd id="sumDay">Lunes</dd></div>
+          </dl>
+          <p class="summary-note" data-i18n="config.priceNote">El importe se confirma al contactar. Esta demo no publica tarifas.</p>
+          <a class="btn btn-gold btn-block" id="waReserve" href="https://wa.me/34632417669" target="_blank" rel="noopener" data-i18n="config.wa">Reservar por WhatsApp</a>
+          <a class="btn btn-ghost btn-block" href="tel:+34632417669" data-i18n="config.call">Llamar 632 41 76 69</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="galeria">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="gallery.eyebrow">Archivo visual</p>
+        <h2 data-i18n="gallery.title">Galería</h2>
+        <p data-i18n="gallery.lead">Fotografías de archivo con licencia libre. Sirven como referencia de acabados, no como portfolio del taller.</p>
+      </div>
+      <div class="filters reveal" role="tablist" aria-label="Filtros">
+        <button type="button" class="filter is-active" data-filter="all" data-i18n="gallery.all">Todos</button>
+        <button type="button" class="filter" data-filter="exterior" data-i18n="gallery.ext">Exterior</button>
+        <button type="button" class="filter" data-filter="interior" data-i18n="gallery.int">Interior</button>
+        <button type="button" class="filter" data-filter="pulido" data-i18n="gallery.pol">Pulido</button>
+        <button type="button" class="filter" data-filter="detalles" data-i18n="gallery.det">Detalles</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <button type="button" class="gallery-item reveal" data-cat="exterior" data-src="./images/exterior.jpg" data-caption-es="Lavado a mano · archivo" data-caption-ca="Rentat a mà · arxiu">
+          <img src="./images/exterior.jpg" alt="" />
+          <span data-i18n="gallery.c1">Lavado a mano</span>
+        </button>
+        <button type="button" class="gallery-item reveal delay-1" data-cat="exterior" data-src="./images/wash.jpg" data-caption-es="Espuma y aclarado · archivo" data-caption-ca="Escuma i esbandida · arxiu">
+          <img src="./images/wash.jpg" alt="" />
+          <span data-i18n="gallery.c2">Espuma y aclarado</span>
+        </button>
+        <button type="button" class="gallery-item reveal delay-2" data-cat="interior" data-src="./images/interior.jpg" data-caption-es="Habitáculo · archivo" data-caption-ca="Habitacle · arxiu">
+          <img src="./images/interior.jpg" alt="" />
+          <span data-i18n="gallery.c3">Habitáculo</span>
+        </button>
+        <button type="button" class="gallery-item reveal" data-cat="pulido" data-src="./images/polish.jpg" data-caption-es="Pintura con brillo · archivo" data-caption-ca="Pintura amb brillantor · arxiu">
+          <img src="./images/polish.jpg" alt="" />
+          <span data-i18n="gallery.c4">Pintura con brillo</span>
+        </button>
+        <button type="button" class="gallery-item reveal delay-1" data-cat="pulido" data-src="./images/headlights.jpg" data-caption-es="Óptica · archivo" data-caption-ca="Òptica · arxiu">
+          <img src="./images/headlights.jpg" alt="" />
+          <span data-i18n="gallery.c5">Óptica</span>
+        </button>
+        <button type="button" class="gallery-item reveal delay-2" data-cat="detalles" data-src="./images/details.jpg" data-caption-es="Agua sobre carrocería · archivo" data-caption-ca="Aigua sobre carrosseria · arxiu">
+          <img src="./images/details.jpg" alt="" />
+          <span data-i18n="gallery.c6">Agua sobre carrocería</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section" id="proceso">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="process.eyebrow">Cómo funciona</p>
+        <h2 data-i18n="process.title">Tres pasos</h2>
+      </div>
+      <ol class="steps">
+        <li class="glass-card step reveal">
+          <span>01</span>
+          <h3 data-i18n="process.s1t">Escríbenos</h3>
+          <p data-i18n="process.s1d">WhatsApp o llamada al 632 41 76 69. Indica vehículo y tratamiento.</p>
+        </li>
+        <li class="glass-card step reveal delay-1">
+          <span>02</span>
+          <h3 data-i18n="process.s2t">Confirmamos hueco</h3>
+          <p data-i18n="process.s2d">Horario de lunes a sábado. Domingo cerrado.</p>
+        </li>
+        <li class="glass-card step reveal delay-2">
+          <span>03</span>
+          <h3 data-i18n="process.s3t">Entrega en Poblenou</h3>
+          <p data-i18n="process.s3d">Carrer de Pallars, 268. Pago con tarjeta, débito o NFC.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 data-i18n="faq.title">Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary data-i18n="faq.q1">¿Dónde estáis?</summary>
+          <p data-i18n="faq.a1">Carrer de Pallars, 268 · Poblenou, Sant Martí, 08005 Barcelona.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-i18n="faq.q2">¿Cuál es el horario?</summary>
+          <p data-i18n="faq.a2">Lunes, viernes y sábado 09:00–19:30. Martes, miércoles y jueves 08:00–19:30. Domingo cerrado.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-i18n="faq.q3">¿Qué servicios ofrecéis?</summary>
+          <p data-i18n="faq.a3">Lavado de detalle a mano, detailing exterior e interior, limpieza profunda de tapicería y cuero, pulido de carrocería y faros, protección y acabado espejo.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-i18n="faq.q4">¿Cómo se puede pagar?</summary>
+          <p data-i18n="faq.a4">Tarjeta de crédito, débito y pago móvil NFC.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-i18n="faq.q5">¿Cómo reservo?</summary>
+          <p data-i18n="faq.a5">Por WhatsApp o llamada al 632 41 76 69. Esta web no muestra precios cerrados.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="visita">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="visit.eyebrow">Poblenou</p>
+        <h2 data-i18n="visit.title">Visítanos</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="glass-card visit-info reveal">
+          <h3>Car Detailing Barcelona</h3>
+          <p class="address">Carrer de Pallars, 268<br />Poblenou, Sant Martí, 08005 Barcelona</p>
+          <p class="rating-line">4,6 ★ · <span data-i18n="visit.reviews">203 reseñas en Google</span></p>
+          <ul class="hours" id="hoursList">
+            <li data-days="1,5,6"><span data-i18n="visit.h1">Lunes, viernes y sábado</span><strong>09:00–19:30</strong></li>
+            <li data-days="2,3,4"><span data-i18n="visit.h2">Martes, miércoles y jueves</span><strong>08:00–19:30</strong></li>
+            <li data-days="0"><span data-i18n="visit.h3">Domingo</span><strong data-i18n="visit.closed">Cerrado</strong></li>
+          </ul>
+          <div class="pay-badges">
+            <span data-i18n="visit.credit">Tarjeta de crédito</span>
+            <span data-i18n="visit.debit">Débito</span>
+            <span>NFC</span>
+          </div>
+          <div class="visit-cta">
+            <a class="btn btn-gold" href="https://wa.me/34632417669" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-ghost" href="tel:+34632417669">632 41 76 69</a>
+          </div>
+        </div>
+        <div class="map-wrap reveal delay-1">
+          <iframe
+            title="Mapa · Carrer de Pallars, 268, Barcelona"
+            src="https://maps.google.com/maps?q=Carrer%20de%20Pallars%20268%2C%2008005%20Barcelona&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Car Detailing Barcelona</strong>
+        <p>Carrer de Pallars, 268 · Poblenou · 08005 Barcelona</p>
+      </div>
+      <p class="footer-note" data-i18n="footer.note">Demo estática. Fotos de archivo con licencia libre. Datos de contacto y horario verificados.</p>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/34632417669" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a href="tel:+34632417669" data-i18n="mobile.call">Llamar 632 41 76 69</a>
+    <a class="mobile-wa" href="https://wa.me/34632417669" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Cerrar">×</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior">‹</button>
+    <figure>
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Siguiente">›</button>
+    <a class="btn btn-gold lb-wa" id="lbWa" href="https://wa.me/34632417669" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
